@@ -179,15 +179,6 @@
       gap: clamp(32px, 6vw, 72px);
       align-items: center;
     }
-    .kicker {
-      display: inline-flex; align-items: center; gap: 9px;
-      margin: 0;
-      font-size: .82rem; font-weight: 500; color: var(--ink-soft);
-      letter-spacing: .02em;
-    }
-    .kicker::before {
-      content: ""; width: 26px; height: 2px; background: var(--stamp); display: inline-block;
-    }
     h1 {
       font-family: var(--font-display);
       font-weight: 800;
@@ -234,25 +225,10 @@
     .stamp-price { font-size: 1.85rem; font-weight: 800; letter-spacing: -.03em; }
     .stamp-unit { font-family: var(--font-body); font-size: .6rem; font-weight: 600; }
 
-    @keyframes rise {
-      from { opacity: 0; transform: translateY(16px); }
-      to   { opacity: 1; transform: none; }
-    }
-    .hero-copy > * { animation: rise .55s ease both; }
-    .hero-copy > *:nth-child(2) { animation-delay: .06s; }
-    .hero-copy > *:nth-child(3) { animation-delay: .12s; }
-    .hero-copy > *:nth-child(4) { animation-delay: .18s; }
-    .hero-art { animation: rise .6s .16s ease both; }
-
     /* ── sections ─────────────────────────────────────────── */
     .section { border-top: 1px solid var(--line); }
     .section-inner { max-width: var(--max); margin: 0 auto; padding: clamp(52px, 7vw, 84px) 24px; }
     .section-head { max-width: 680px; margin-bottom: clamp(28px, 4vw, 44px); }
-    .section-label {
-      margin: 0 0 8px;
-      font-size: .8rem; font-weight: 600; color: var(--stamp);
-      letter-spacing: .02em;
-    }
     h2 {
       margin: 0;
       font-family: var(--font-display);
@@ -282,7 +258,6 @@
 
     /* ingredients */
     .ingredients { background: var(--leaf); color: var(--white); border-top: 0; }
-    .ingredients .section-label { color: #E8B33C; }
     .ingredients h2 { color: var(--white); }
     .grind { list-style: none; margin: 0 0 30px; padding: 0; max-width: 620px; }
     .grind li {
@@ -434,7 +409,7 @@
       <img src="1000010078.png" width="546" height="371" alt="" />
       <span>
         <span class="brand-name">Annachi Maavu</span>
-        <span class="brand-sub">Idli · Dosai · Maavu · Dindigul</span>
+        <span class="brand-sub">Idli Dosai Maavu Dindigul</span>
       </span>
     </a>
     <nav class="menu" aria-label="Main">
@@ -454,7 +429,6 @@
 
   <section class="hero" id="home" aria-labelledby="hero-title">
     <div class="hero-copy">
-      <p class="kicker">Dindigul, Tamil Nadu · since 1984</p>
       <h1 id="hero-title">Soft idli, crisp dosai, the maavu four decades made.</h1>
       <p class="lede">Stone-ground idli-dosai batter from our family mill: rice, urid dhal, venthayam and purified water. Nothing else.</p>
       <div class="hero-actions">
@@ -481,7 +455,6 @@
   <section class="section" id="why" aria-labelledby="why-title">
     <div class="section-inner">
       <div class="section-head">
-        <p class="section-label">Why families keep coming back</p>
         <h2 id="why-title">A mill, not a factory.</h2>
       </div>
       <div class="why-list">
@@ -517,7 +490,6 @@
   <section class="ingredients" id="ingredients" aria-labelledby="ing-title">
     <div class="section-inner">
       <div class="section-head">
-        <p class="section-label">What goes into the grind</p>
         <h2 id="ing-title">Pure ingredients, weighed by hand.</h2>
       </div>
       <ul class="grind">
@@ -533,7 +505,6 @@
   <section class="section" id="order" aria-labelledby="order-title">
     <div class="section-inner">
       <div class="section-head">
-        <p class="section-label">How to order</p>
         <h2 id="order-title">Four steps to breakfast.</h2>
       </div>
       <div class="steps">
@@ -575,7 +546,6 @@
   <section class="section" id="contact" aria-labelledby="contact-title">
     <div class="section-inner">
       <div class="section-head">
-        <p class="section-label">Visit the shop</p>
         <h2 id="contact-title">Come hungry, leave with a bag.</h2>
       </div>
       <div class="contact-grid">
