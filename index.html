@@ -385,10 +385,15 @@
       .contact-grid { grid-template-columns: 1fr; }
     }
     @media (max-width: 720px) {
-      .menu { display: none; }
+      main { padding-bottom: 100px; }
+      .menu {
+        margin-top: 10px; width: 100%;
+        justify-content: center; gap: 16px;
+        flex-wrap: wrap; padding-top: 8px;
+        border-top: 1px solid var(--line);
+      }
+      .masthead .button { margin-left: 0; width: auto; }
       .why-list { grid-template-columns: 1fr; }
-      .masthead-inner { gap: 12px; }
-      .masthead .button { margin-left: auto; }
       .brand-sub { display: none; }
       .stamp { right: -8px; bottom: -26px; width: 104px; height: 104px; }
       .stamp-price { font-size: 1.6rem; }
