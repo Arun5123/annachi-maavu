@@ -86,13 +86,13 @@
       "@type": "OpeningHoursSpecification",
       "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
       "opens": "06:00",
-      "closes": "11:30"
+      "closes": "10:00"
     },
     {
       "@type": "OpeningHoursSpecification",
       "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-      "opens": "16:30",
-      "closes": "21:00"
+      "opens": "18:00",
+      "closes": "22:00"
     }
   ],
   "servesCuisine": "South Indian"
@@ -683,8 +683,8 @@
         <div>
           <p class="open7" data-i18n="open7">வாரம் 7 நாளும் திறந்திருக்கும்</p>
           <table class="hours">
-            <tr><th scope="row" data-i18n="morning">காலை</th><td data-i18n="mTime">6:00 – 11:30</td></tr>
-            <tr><th scope="row" data-i18n="evening">மாலை</th><td data-i18n="eTime">4:30 – 9:00</td></tr>
+            <tr><th scope="row" data-i18n="morning">காலை</th><td data-i18n="mTime">6:00 – 10:00</td></tr>
+            <tr><th scope="row" data-i18n="evening">மாலை</th><td data-i18n="eTime">6:00 – 10:00</td></tr>
           </table>
           <ul class="info">
             <li>
@@ -820,8 +820,8 @@
     fq5: "Do you take bulk orders for weddings and functions?", fa5: "Yes. We supply idli dosa batter in bulk for weddings, festivals, family functions and hotels. Send the quantity and date on WhatsApp in advance.",
     shopTitle: "Shop timings & address",
     open7: "Open all 7 days",
-    morning: "Morning", mTime: "6:00 AM – 11:30 AM",
-    evening: "Evening", eTime: "4:30 PM – 9:00 PM",
+    morning: "Morning", mTime: "6:00 AM – 10:00 AM",
+    evening: "Evening", eTime: "6:00 PM – 10:00 PM",
     addr: "Annachi Maavu,<br>49/0, Mengles Road,<br>Opposite Old EB Office, Near Mangalam Towers,<br>Mendonsa Colony, Dindigul – 624003",
     directions: "Get directions on Google Maps",
     footName: "Annachi Idli Dosai Maavu",
@@ -833,8 +833,8 @@
     title: "Annachi Maavu | Fresh Idli & Dosai Batter in Dindigul since 1984"
   };
   var STATUS = {
-    ta: { open: "இப்போது கடை திறந்துள்ளது", m: "கடை மூடியுள்ளது. காலை 6 மணிக்கு திறக்கும்", e: "கடை மூடியுள்ளது. மாலை 4:30 மணிக்கு திறக்கும்", n: "கடை மூடியுள்ளது. நாளை காலை 6 மணிக்கு திறக்கும்" },
-    en: { open: "Open now", m: "Closed. Opens at 6:00 AM", e: "Closed. Opens at 4:30 PM", n: "Closed. Opens tomorrow at 6:00 AM" }
+    ta: { open: "இப்போது கடை திறந்துள்ளது", m: "கடை மூடியுள்ளது. காலை 6 மணிக்கு திறக்கும்", e: "கடை மூடியுள்ளது. மாலை 6 மணிக்கு திறக்கும்", n: "கடை மூடியுள்ளது. நாளை காலை 6 மணிக்கு திறக்கும்" },
+    en: { open: "Open now", m: "Closed. Opens at 6:00 AM", e: "Closed. Opens at 6:00 PM", n: "Closed. Opens tomorrow at 6:00 AM" }
   };
 
   var root = document.documentElement;
@@ -849,9 +849,9 @@
     var now = new Date();
     var ist = (now.getUTCHours() * 60 + now.getUTCMinutes() + 330) % 1440;
     var key;
-    if ((ist >= 360 && ist < 690) || (ist >= 990 && ist < 1260)) key = "open";
+    if ((ist >= 360 && ist < 600) || (ist >= 1080 && ist < 1320)) key = "open";
     else if (ist < 360) key = "m";
-    else if (ist < 990) key = "e";
+    else if (ist < 1080) key = "e";
     else key = "n";
     el.textContent = STATUS[lang][key];
     el.classList.toggle("is-open", key === "open");
